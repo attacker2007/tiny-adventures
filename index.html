@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f0e8">
+  <meta name="description" content="A pocket-sized field guide to doing wonderfully small things. Pick a tiny adventure, then keep the story.">
+  <title>Tiny Adventures — a field guide to ordinary magic</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✳%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#top" aria-label="Tiny Adventures home"><span class="brand-mark">✳</span> field notes for the curious</a><button class="journal-link" id="journal-link">Your field notes <span id="note-count">0</span> ↗</button></header>
+  <main id="top">
+    <section class="intro"><p class="eyebrow"><span class="live-dot"></span> OPEN WHEN THE DAY FEELS A LITTLE TOO ORDINARY</p><h1>Make room for<br><em>small wonders.</em></h1><p class="lede">A pocket-sized field guide to noticing more. Pick a tiny adventure, take it at your own pace, and keep the story.</p></section>
+    <section class="explorer" aria-label="Adventure picker">
+      <div class="picker-head"><div><span class="section-label">01 / CHOOSE YOUR MOOD</span><h2>What sounds good?</h2></div><span class="tiny-scribble" aria-hidden="true">✳</span></div>
+      <div class="chips" role="group" aria-label="Choose an adventure mood"><button class="chip active" data-mood="any">Surprise me <span>✳</span></button><button class="chip" data-mood="outside">Outside <span>↗</span></button><button class="chip" data-mood="cozy">Cozy <span>☾</span></button><button class="chip" data-mood="social">With people <span>♡</span></button><button class="chip" data-mood="curious">Curious <span>⌕</span></button></div>
+      <article class="prompt-card" aria-live="polite"><div class="card-meta"><span id="prompt-category">A LITTLE OUTSIDE</span><span id="prompt-number">FIELD NOTE Nº 001</span></div><div class="card-body"><span class="quote-mark">“</span><h3 id="prompt-text">Take the long way home. Notice one thing you’ve never noticed before.</h3></div><div class="card-foot"><span id="prompt-time">◷ &nbsp;10 minutes</span><button class="save-button" id="save-button" aria-label="Save this prompt">♡ <span>Save</span></button></div></article>
+      <div class="actions"><button class="primary-button" id="new-prompt">Find me a tiny adventure <span>↗</span></button><button class="text-button" id="copy-prompt">↗ &nbsp;Copy prompt</button></div>
+      <p class="soft-note">No prep. No pressure. Just a little nudge toward noticing.</p>
+    </section>
+    <section class="notes-section" id="notes"><div class="notes-heading"><div><span class="section-label">02 / THE THINGS YOU DID</span><h2>Your field notes<span class="period">.</span></h2></div><div class="notes-actions"><button id="export-button" class="outline-button">Download notes ↓</button><button id="clear-button" class="clear-button">Clear all</button></div></div><div id="notes-list" class="notes-list"></div><div id="empty-state" class="empty-state"><span class="empty-star">✳</span><p>Your stories go here.<br><span>Save an adventure to start your field notes.</span></p></div></section>
+    <section class="closing"><span>✳</span><p>GOOD THINGS ARE OFTEN QUITE SMALL.</p><span>✳</span></section>
+  </main>
+  <footer><span>Made for unremarkable Tuesdays and everything between.</span><span>TAKE WHAT YOU NEED · LEAVE A LITTLE WONDER</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
